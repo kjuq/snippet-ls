@@ -75,12 +75,12 @@ local function generate_complete_item(label, body)
 	return {
 		-- detail = desc or 'User Snippet',
 		label = label,
-		kind = vim.lsp.protocol.CompletionItemKind['Snippet'],
+		kind = vim.lsp.protocol.CompletionItemKind.Snippet,
 		documentation = {
 			value = body,
 			kind = vim.lsp.protocol.MarkupKind.Markdown,
 		},
-		insertTextFormat = vim.lsp.protocol.InsertTextFormat.Snippet,
+		insertTextFormat = vim.lsp.protocol.InsertTextFormat.PlainText,
 		insertText = body,
 		-- sortText = 'ZZZZZZZZZ' .. label, -- Omnifunc does not support `sortText`
 		filterText = label,

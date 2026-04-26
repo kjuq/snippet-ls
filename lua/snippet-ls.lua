@@ -80,9 +80,10 @@ local function generate_complete_item(label, body)
 			value = body,
 			kind = vim.lsp.protocol.MarkupKind.Markdown,
 		},
-		insertTextFormat = vim.lsp.protocol.InsertTextFormat.PlainText,
+		-- insertTextFormat = vim.lsp.protocol.InsertTextFormat.PlainText,
+		insertTextFormat = vim.lsp.protocol.InsertTextFormat.Snippet,
 		insertText = body,
-		-- sortText = 'ZZZZZZZZZ' .. label, -- Omnifunc does not support `sortText`
+		-- sortText = '000000000_' .. label, -- Omnifunc does not support `sortText`
 		filterText = label,
 	}
 end
